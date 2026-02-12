@@ -1,4 +1,4 @@
-# Movie_Rec_Model-Collaborative_Filtering
+# Movie_Recommendation_Model
 This repository contains a Movie Recommendation System built using Collaborative Filtering with KNN (K-nearest neighbours) algorithm and cosine similarity.  The system recommends based on users’ preferences and past behaviors by finding movies similar to those they’ve rated using patterns from all users.
 
 As new content is continuously generated at an exponential rate, it becomes inefficient to analyze the entire dataset of users or items when making recommendations. To improve the speed of generating recommendations, we focus on collaborative filtering approach involving KNN(K-nearest neighbours) principle and cosine angle as a parameter to find the similarity between the users.
